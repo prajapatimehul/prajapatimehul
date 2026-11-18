@@ -22,6 +22,7 @@ Founder at [Eagerminds](https://eagerminds.in). Building AI-powered tools and au
 
 ## Current Projects
 
+- 🏭 **[software-factory](https://github.com/prajapatimehul/software-factory)** - Claude Code setup for running one client project: agents build, review and test; a human keeps the yes for production and client mail. Fork it per client
 - 🔍 **[claude-aws-cost-saver](https://github.com/prajapatimehul/claude-aws-cost-saver)** - Claude Code plugin: 163 AWS cost optimization checks across EC2, RDS, S3, Lambda & 30+ services
 - 🛡️ **[comp-agent](https://github.com/prajapatimehul/comp-agent)** - SOC2/HIPAA compliance agent: Prowler + Claude Code
 - 🏗️ **[soc2-hipaa-aws-infra](https://github.com/prajapatimehul/soc2-hipaa-aws-infra)** - SOC2 & HIPAA compliant AWS infrastructure with Terraform
