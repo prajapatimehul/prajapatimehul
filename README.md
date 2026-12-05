@@ -16,7 +16,7 @@ Founder of [EagerMinds](https://www.eagerminds.in), an AI engineering studio in 
 
 ## Work with EagerMinds
 
-- **[Software Factory Pilot](https://www.eagerminds.in/software-factory)** - Claude Code consulting on one existing repo and one real ticket. $1,500 fixed, 7 to 10 working days. Your developer approves before merge.
+- **[Software Factory Pilot](https://www.eagerminds.in/software-factory)** - Claude Code consulting on one existing repo and one real ticket, in 7 to 10 working days. Your developer approves before merge.
 - **[Vendor Pulse](https://www.eagerminds.in/vendor-pulse)** - Our own product. One place to watch your clients' Amazon Vendor Central accounts: chargebacks, product availability and sales reporting.
 
 ![GitHub stars](https://img.shields.io/github/stars/prajapatimehul?style=social)
