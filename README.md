@@ -29,20 +29,3 @@ Founder of [EagerMinds](https://www.eagerminds.in)
 [![X](https://img.shields.io/badge/@curiousmehul-000000?style=flat&logo=x&logoColor=white)](https://x.com/curiousmehul)
 [![Email](https://img.shields.io/badge/Email-mehulprajapati85345@gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:mehulprajapati85345@gmail.com)
 [![Website](https://img.shields.io/badge/Website-eagerminds.in-000000?style=flat&logo=safari&logoColor=white)](https://www.eagerminds.in)
-
----
-
-## Philosophy
-
-> "Automate everything, optimize ruthlessly, ship fast."
-
-I build tools to solve my own problems - AWS costs too high? Build a scanner. Compliance audits painful? Automate with AI. Manual invoicing tedious? Generate PDFs automatically.
-
----
-
-## Random Facts
-
-- 💪 Fitness enthusiast - discipline in the gym, discipline in the code
-- 📈 Stock market enthusiast - let's talk trading strategies
-- ☁️ AWS certified and cloud-obsessed
-- 🤖 Currently deep in AI agent development with Claude Code
