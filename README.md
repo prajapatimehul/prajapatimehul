@@ -12,7 +12,7 @@
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
 
-Founder of [EagerMinds](https://www.eagerminds.in), an AI engineering studio in Ahmedabad, India. We set up and run Claude Code development workflows for software teams, build AI agents on AWS, and make [Vendor Pulse](https://www.eagerminds.in/vendor-pulse), a dashboard for Amazon Vendor Central agencies.
+Founder of [EagerMinds](https://www.eagerminds.in)
 
 ## Current Projects
 
