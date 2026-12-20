@@ -14,24 +14,13 @@
 
 Founder of [EagerMinds](https://www.eagerminds.in), an AI engineering studio in Ahmedabad, India. We set up and run Claude Code development workflows for software teams, build AI agents on AWS, and make [Vendor Pulse](https://www.eagerminds.in/vendor-pulse), a dashboard for Amazon Vendor Central agencies.
 
-## Work with EagerMinds
-
-- **[Software Factory Pilot](https://www.eagerminds.in/software-factory)** - Claude Code consulting on one existing repo and one real ticket, in 7 to 10 working days. Your developer approves before merge.
-- **[Vendor Pulse](https://www.eagerminds.in/vendor-pulse)** - Our own product. One place to watch your clients' Amazon Vendor Central accounts: chargebacks, product availability and sales reporting.
-
-![GitHub stars](https://img.shields.io/github/stars/prajapatimehul?style=social)
-![GitHub followers](https://img.shields.io/github/followers/prajapatimehul?style=social)
-
----
-
-
 ## Current Projects
 
-- 🏭 **[software-factory](https://github.com/prajapatimehul/software-factory)** - Claude Code setup for running one client project: agents build, review and test; a human keeps the yes for production and client mail. Fork it per client
-- 🔍 **[claude-aws-cost-saver](https://github.com/prajapatimehul/claude-aws-cost-saver)** - Claude Code plugin: 180 AWS cost optimization checks across EC2, RDS, S3, Lambda & 30+ services
-- 🛡️ **[Compliance Pilot](https://github.com/prajapatimehul/comp-agent)** (repo: comp-agent) - Scans an AWS account for SOC 2 and HIPAA gaps with Prowler and fixes them only after a person approves
-- 🏗️ **[soc2-hipaa-aws-infra](https://github.com/prajapatimehul/soc2-hipaa-aws-infra)** - SOC2 & HIPAA compliant AWS infrastructure with Terraform
-- 🧾 **[gst-invoice](https://github.com/prajapatimehul/gst-invoice)** - GST-compliant invoice generator for Upwork freelancers with automated PDF & exchange rates
+- 🏭 **[Software Factory](https://github.com/prajapatimehul/software-factory)** – Claude Code agents build, review and test code. A human approves production changes and client emails.
+- 🔍 **[AWS Cost Saver](https://github.com/prajapatimehul/claude-aws-cost-saver)** – A plugin for Claude Code and Codex that finds unused AWS resources and estimates potential savings.
+- 🎨 **Creative Studio** – Turns an Amazon product link into six listing images and a wide banner for review.
+- 📊 **[Vendor Pulse](https://www.eagerminds.in/vendor-pulse)** – Helps agencies track chargebacks, product availability and sales across Amazon Vendor Central accounts.
+- 📈 **[Counthouse](https://counthouse.in)** – Spots Instagram posts that perform better than usual and counts comments asking about price.
 
 ---
 
